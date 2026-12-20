@@ -1,0 +1,45 @@
+{
+    "base_model": "nvidia/aerial-isac-neural-mti",
+    "base_model_version": "v0.1.0",
+    "model_parameters": 1351841,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "common_training_parameters": {
+        "epochs": 3,
+        "batch": 8,
+        "workers": 0,
+        "lr": 0.0001,
+        "channels": 7,
+        "span": 5,
+        "temporal_span": 8,
+        "temporal_fallback": "real",
+        "rollout": 2,
+        "consistency": 0.10,
+        "lambda_floor": 0.10,
+        "traj_weight": 0.30,
+        "traj_threshold_db": 5,
+        "keep_db": 12,
+        "cvar_frac": 0.05,
+        "attenuate_only": true,
+        "amp": "bf16",
+        "seed": 2026
+    },
+    "experiments": {
+        "FT-002": {
+            "training_runs": 14,
+            "training_anchors": 8960,
+            "validation_anchors": 3840,
+            "test_anchors": 3840,
+            "training_duration_minutes": 6.3,
+            "checkpoint": "neural_mti_gpu_ft002.pt"
+        },
+        "FT-003": {
+            "training_runs": 28,
+            "training_anchors": 17920,
+            "validation_anchors": 3840,
+            "test_anchors": 3840,
+            "training_duration_minutes": 12.6,
+            "checkpoint": "neural_mti_gpu_ft003.pt"
+        }
+    }
+}
