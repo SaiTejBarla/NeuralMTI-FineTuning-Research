@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this repository."
+title: "Resource-Efficient NeuralMTI Fine-Tuning for Integrated Sensing and Communication"
+type: software
+authors:
+  - family-names: "Barla"
+    given-names: "Venkata Satya Saitej"
+  - family-names: "Pastaay"
+    given-names: "Abhijeet"
+abstract: >
+  Independent experimental research investigating the fine-tuning
+  and evaluation of NVIDIA NeuralMTI using synthetic wireless
+  sensing data and consumer-grade computing hardware. The study
+  includes 40 simulation scenarios, 25600 raw sensing windows,
+  three fine-tuning experiments, and comparative evaluation on
+  held-out simulation data.
+keywords:
+  - NeuralMTI
+  - NVIDIA
+  - 6G
+  - ISAC
+  - wireless sensing
+  - deep learning
+  - fine-tuning
+  - signal processing
+  - Sionna RT
+  - PyTorch
+  - CUDA
