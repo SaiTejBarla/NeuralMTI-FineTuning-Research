@@ -132,4 +132,17 @@ The original NeuralMTI architecture, weights and SDK are developed by NVIDIA and
 Licensing and citation
 The original pretrained model is distributed under the OpenMDW 1.1 license according to its model card. Review applicable upstream terms before redistributing derived checkpoints, SDK code or data. No separate license is asserted for third-party materials here.
 
+## Research Publication
+
+This independent research study has been publicly archived
+on Zenodo.
+
+- Authors: Barla Venkata Satya SaiTej and Abhijeet Pastay
+- Publication date: December 20, 2026
+- Version: 1.0.0
+- DOI: 10.5281/zenodo.25453212
+
+Publication:
+https://doi.org/10.5281/zenodo.25453212
+
 The research report is a preliminary technical study, not a peer-reviewed paper. Citation metadata and a persistent research identifier may be added after mentor review and archival publication.
