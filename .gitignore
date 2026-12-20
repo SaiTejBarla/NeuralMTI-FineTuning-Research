@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NeuralMTI datasets and simulation exports
+datasets/
+data/
+exports/
+**/variants_span*/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Large numerical data
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Python environments
+venv/
+.venv/
+env/
+__pycache__/
+
+# NVIDIA SDK
+aerial-isac-sdk/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
