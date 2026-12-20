@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this research, please cite this repository."
 title: "Resource-Efficient NeuralMTI Fine-Tuning for Integrated Sensing and Communication"
 type: software
+doi: "10.5281/zenodo.25453212"
 authors:
   - family-names: "Barla"
     given-names: "Venkata Satya Saitej"
