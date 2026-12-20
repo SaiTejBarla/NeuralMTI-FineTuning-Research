@@ -1,0 +1,414 @@
+{
+  "format": "neural-mti-dataset",
+  "version": 1,
+  "source": "aerial_isac.pipeline.neural_mti.export_training_data (dev-isac Sionna-RT; parking-lot scene, 4 UE -> 1 BS)",
+  "target_model": "tr38901",
+  "impairments": "rx_drift",
+  "clean_target": "all",
+  "tx_power_range_dbm": [
+    13.0,
+    23.0
+  ],
+  "runs": [
+    {
+      "run_tag": "r000_human_1t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 15.15
+    },
+    {
+      "run_tag": "r001_human_2t",
+      "split": "test",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.28
+    },
+    {
+      "run_tag": "r008_human_2t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 17.19
+    },
+    {
+      "run_tag": "r009_human_1t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 16.89
+    },
+    {
+      "run_tag": "r016_human_1t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.1
+    },
+    {
+      "run_tag": "r017_human_1t",
+      "split": "test",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.75
+    },
+    {
+      "run_tag": "r024_human_2t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 19.26
+    },
+    {
+      "run_tag": "r025_human_1t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 14.68
+    },
+    {
+      "run_tag": "r032_human_1t",
+      "split": "train",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 16.56
+    },
+    {
+      "run_tag": "r033_human_1t",
+      "split": "val",
+      "type": "human",
+      "model": "tr38901.human.model-2",
+      "target_model": "tr38901.human.model-2",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 14.99
+    },
+    {
+      "run_tag": "r100_uavS_2t",
+      "split": "test",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 22.66
+    },
+    {
+      "run_tag": "r101_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 21.5
+    },
+    {
+      "run_tag": "r108_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 15.75
+    },
+    {
+      "run_tag": "r109_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 21.06
+    },
+    {
+      "run_tag": "r116_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.97
+    },
+    {
+      "run_tag": "r117_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 16.55
+    },
+    {
+      "run_tag": "r124_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 14.42
+    },
+    {
+      "run_tag": "r125_uavS_2t",
+      "split": "test",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.95
+    },
+    {
+      "run_tag": "r132_uavS_1t",
+      "split": "train",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 22.98
+    },
+    {
+      "run_tag": "r133_uavS_1t",
+      "split": "val",
+      "type": "uavS",
+      "model": "tr38901.uav-small-size",
+      "target_model": "tr38901.uav-small-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 21.47
+    },
+    {
+      "run_tag": "r200_uavL_2t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.48
+    },
+    {
+      "run_tag": "r201_uavL_2t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 21.55
+    },
+    {
+      "run_tag": "r208_uavL_1t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 21.15
+    },
+    {
+      "run_tag": "r209_uavL_1t",
+      "split": "val",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.07
+    },
+    {
+      "run_tag": "r216_uavL_2t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.7
+    },
+    {
+      "run_tag": "r217_uavL_1t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 19.75
+    },
+    {
+      "run_tag": "r224_uavL_2t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 18.63
+    },
+    {
+      "run_tag": "r225_uavL_1t",
+      "split": "val",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 16.79
+    },
+    {
+      "run_tag": "r232_uavL_1t",
+      "split": "train",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.52
+    },
+    {
+      "run_tag": "r233_uavL_2t",
+      "split": "test",
+      "type": "uavL",
+      "model": "tr38901.uav-large-size",
+      "target_model": "tr38901.uav-large-size",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 15.5
+    },
+    {
+      "run_tag": "r300_veh_1t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 22.82
+    },
+    {
+      "run_tag": "r301_veh_2t",
+      "split": "val",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 18.09
+    },
+    {
+      "run_tag": "r308_veh_1t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 20.71
+    },
+    {
+      "run_tag": "r309_veh_2t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.59
+    },
+    {
+      "run_tag": "r316_veh_1t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 15.74
+    },
+    {
+      "run_tag": "r317_veh_2t",
+      "split": "test",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.94
+    },
+    {
+      "run_tag": "r324_veh_1t",
+      "split": "val",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 1,
+      "tx_power_dbm": 13.89
+    },
+    {
+      "run_tag": "r325_veh_2t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 22.78
+    },
+    {
+      "run_tag": "r332_veh_2t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 17.06
+    },
+    {
+      "run_tag": "r333_veh_2t",
+      "split": "train",
+      "type": "veh",
+      "model": "tr38901.vehicle-single-sp",
+      "target_model": "tr38901.vehicle-single-sp",
+      "site": "parking-lot",
+      "n_targets": 2,
+      "tx_power_dbm": 20.83
+    }
+  ]
+}
